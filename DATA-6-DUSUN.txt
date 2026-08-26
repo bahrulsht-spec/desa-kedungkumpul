@@ -1,0 +1,75 @@
+DATA RESMI 6 DUSUN DESA KEDUNGKUMPUL
+=====================================
+
+1. Dusun Kedung
+   Total Penduduk : 432 jiwa
+   Laki-laki      : 221 orang
+   Perempuan      : 211 orang
+   Jumlah KK      : 102 KK
+   Jumlah RT      : 4 unit
+   Jumlah RW      : 1 unit
+
+2. Dusun Kemlaten
+   Total Penduduk : 258 jiwa
+   Laki-laki      : 126 orang
+   Perempuan      : 132 orang
+   Jumlah KK      : 77 KK
+   Jumlah RT      : 2 unit
+   Jumlah RW      : 1 unit
+
+3. Dusun Keduwul
+   Total Penduduk : 213 jiwa
+   Laki-laki      : 109 orang
+   Perempuan      : 104 orang
+   Jumlah KK      : 54 KK
+   Jumlah RT      : 2 unit
+   Jumlah RW      : 1 unit
+
+4. Dusun Prembukan
+   Total Penduduk : 284 jiwa
+   Laki-laki      : 146 orang
+   Perempuan      : 138 orang
+   Jumlah KK      : 71 KK
+   Jumlah RT      : 2 unit
+   Jumlah RW      : 1 unit
+
+5. Dusun Kepuh
+   Total Penduduk : 421 jiwa
+   Laki-laki      : 207 orang
+   Perempuan      : 214 orang
+   Jumlah KK      : 128 KK
+   Jumlah RT      : 5 unit
+   Jumlah RW      : 1 unit
+
+6. Dusun Walangkopo
+   Total Penduduk : 594 jiwa
+   Laki-laki      : 286 orang
+   Perempuan      : 308 orang
+   Jumlah KK      : 162 KK
+   Jumlah RT      : 5 unit
+   Jumlah RW      : 1 unit
+
+TOTAL DESA KEDUNGKUMPUL
+-----------------------
+Penduduk  : 2202 jiwa
+Laki-laki : 1095 orang
+Perempuan : 1107 orang
+KK        : 594 KK
+RT        : 20 unit
+RW        : 6 unit
+
+Pengecekan:
+Semua total penduduk per dusun sesuai dengan laki-laki + perempuan.
+
+CATATAN:
+Data Kedung yang tertulis "TW 1 unit" diperlakukan sebagai "RW 1 unit".
+
+CARA MEMASUKKAN KE DATABASE YANG SUDAH ADA
+------------------------------------------
+1. Start Apache dan MySQL di XAMPP.
+2. Buka:
+   http://localhost/kedungkumpul/isi-data-6-dusun.php
+3. Klik:
+   Masukkan Data 6 Dusun Sekarang
+
+Tidak perlu membuka phpMyAdmin.

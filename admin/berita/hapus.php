@@ -1,0 +1,3 @@
+<?php
+require_once '../../config/functions.php';require_admin_relative('../login.php');
+require_editor();if($_SERVER['REQUEST_METHOD']!=='POST')redirect('index.php');verify_csrf();$id=(int)($_POST['id']??0);$q=$conn->prepare("SELECT gambar FROM berita WHERE id=?");$q->bind_param('i',$id);$q->execute();$r=$q->get_result()->fetch_assoc();$d=$conn->prepare("DELETE FROM berita WHERE id=?");$d->bind_param('i',$id);$d->execute();audit_log($conn,'delete','berita',$id,'Menghapus berita');if($r&&$r['gambar']){$p=dirname(__DIR__,2).'/'.$r['gambar'];if(is_file($p))@unlink($p);}flash('success','Berita dihapus.');redirect('index.php');

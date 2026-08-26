@@ -1,0 +1,34 @@
+Options -Indexes
+DirectoryIndex index.php
+ServerSignature Off
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Blok akses langsung ke folder internal aplikasi.
+    RewriteRule ^(?:config|includes|storage)(?:/|$) - [F,L,NC]
+
+    # Blok file instalasi/database dari browser.
+    RewriteRule ^(?:database(?:-hosting|-xampp)?\.sql|upgrade.*\.sql|README.*\.txt|INSTALL.*\.txt)$ - [F,L,NC]
+</IfModule>
+
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(self)"
+</IfModule>
+
+<FilesMatch "(^\.|\.sql$|\.log$|\.ini$|database\.private\.php$)">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order allow,deny
+        Deny from all
+    </IfModule>
+</FilesMatch>
+
+# HTTPS:
+# Aktifkan redirect HTTPS dari panel hosting/cPanel.
+# Jangan memaksa HTTPS di sini sebelum SSL domain aktif agar website tidak loop/error.

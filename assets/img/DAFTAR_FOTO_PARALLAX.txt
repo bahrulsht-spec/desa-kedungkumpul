@@ -1,0 +1,17 @@
+FOTO YANG BISA ANDA MASUKKAN KE FOLDER INI
+===========================================
+
+Semua gambar bersifat opsional. Jika belum ada, website tetap tampil dengan gradient.
+
+1. hero-poster.jpg
+2. parallax-dusun.jpg
+3. parallax-pelayanan.jpg
+4. parallax-sawah.jpg
+5. dusun-kedung.jpg
+6. dusun-kemlaten.jpg
+7. dusun-keduwul.jpg
+8. dusun-prembukan.jpg
+9. dusun-kepuh.jpg
+10. dusun-walangkopo.jpg
+
+Gunakan foto landscape minimal 1600x900 agar efek parallax terlihat bagus.

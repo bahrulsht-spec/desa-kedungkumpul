@@ -1,0 +1,90 @@
+WEBSITE DESA KEDUNGKUMPUL - VERSI DATABASE STABIL
+==================================================
+
+KENAPA VERSI INI DIBUAT?
+Versi sebelumnya mempunyai beberapa file upgrade SQL. Jika file upgrade
+tertentu di-import lebih dari sekali, phpMyAdmin dapat menampilkan error
+seperti "Duplicate column", "table already exists", atau bentrok struktur.
+
+VERSI INI TIDAK MEMERLUKAN IMPORT UPGRADE SATU PER SATU.
+
+==================================================
+CARA PALING MUDAH UNTUK XAMPP
+==================================================
+
+1. Backup folder website lama.
+2. Ganti dengan folder website versi ini.
+3. Buka XAMPP Control Panel.
+4. Start Apache.
+5. Start MySQL.
+6. Buka browser:
+
+   http://localhost/kedungkumpul/setup-database.php
+
+7. Klik:
+
+   Periksa & Perbaiki Database
+
+8. Tunggu sampai muncul tulisan BERHASIL.
+9. Klik Buka Login Admin.
+
+Anda TIDAK perlu membuka phpMyAdmin dan TIDAK perlu import file upgrade
+untuk memperbaiki database lama.
+
+Perbaikan database menjaga data yang sudah ada. Script hanya membuat tabel
+atau kolom yang belum tersedia dan menyesuaikan struktur yang dibutuhkan.
+
+==================================================
+JIKA BELUM PUNYA AKUN ADMIN
+==================================================
+
+Buka:
+
+http://localhost/kedungkumpul/admin/setup-admin.php
+
+Buat akun pertama, kemudian login melalui:
+
+http://localhost/kedungkumpul/admin/login.php
+
+==================================================
+DATA DUSUN KEDUNG
+==================================================
+
+Sudah disetel:
+Total penduduk : 432 jiwa
+Laki-laki      : 221 orang
+Perempuan      : 211 orang
+Jumlah KK      : 102 KK
+Jumlah RT      : 4 unit
+Jumlah RW      : 1 unit
+
+==================================================
+UNTUK INSTALASI BARU DI XAMPP
+==================================================
+
+Cara yang disarankan tetap:
+http://localhost/kedungkumpul/setup-database.php
+
+File SQL manual tersedia di:
+database/database-xampp-baru.sql
+
+Gunakan file SQL hanya jika Anda memang ingin membuat database baru secara
+manual melalui phpMyAdmin.
+
+==================================================
+UNTUK HOSTING BARU
+==================================================
+
+Buat database kosong dari cPanel, lalu import:
+
+database/database-hosting-baru.sql
+
+Kemudian copy:
+config/database.private.example.php
+menjadi:
+config/database.private.php
+
+dan isi nama database, username database, serta password dari hosting.
+
+JANGAN menjalankan setup-database.php di hosting. Halaman tersebut hanya
+bisa dibuka dari localhost sebagai perlindungan keamanan.
